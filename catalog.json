@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796322783225,
+  "generatedAt": 1796324819975,
   "stable": null,
   "preview": {
-    "tag": "main-7b0ee95",
-    "title": "Compositeur : sonde de la fence implicite des dmabuf clients",
-    "summary": "Diagnostic seul, aucune attente ajout\u00e9e. \u00c0 chaque nouveau dmabuf d'un client, DMABUFIOCTLEXPORTSYNCFILE (lecture) puis poll sans attente ; toutes les 600 trames une ligne [perf] client fence over N commits: X already signalled, Y still pending, Z without a readable fence, et une ligne d'erreur avec l'errno la premi\u00e8re fois.",
-    "commit": "7b0ee95735ee32a565268f2f9af73a5aaedab4ad",
+    "tag": "main-6969a50",
+    "title": "R\u00e9glages : la page des mises \u00e0 jour dit pourquoi elle ne propose rien",
+    "summary": "Retour RedMagic : la page Mises \u00e0 jour des R\u00e9glages affichait \u00ab \u00c0 jour \u2014 LityOS main-7b0ee95 \u00bb alors que rien n'\u00e9tait install\u00e9.",
+    "commit": "6969a50bba2013a9858e934ece0e017a0726856a",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796322770000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-7b0ee95",
+    "publishedAt": 1796324805000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-6969a50",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-7b0ee95.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-7b0ee95/LityOS-main-7b0ee95.apk",
-        "size": 52144763,
-        "sha256": "894af7c5de1066e65c9621016b67b351670934c2c07c42386f9d997c5e6d18fe",
+        "name": "LityOS-main-6969a50.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-6969a50/LityOS-main-6969a50.apk",
+        "size": 52148859,
+        "sha256": "14438512b41366785d94b8d5e61c500cd313f42912ce464b0a6d562b99effa50",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "6969a50bba2013a9858e934ece0e017a0726856a",
+      "title": "R\u00e9glages : la page des mises \u00e0 jour dit pourquoi elle ne propose rien",
+      "summary": "Retour RedMagic : la page Mises \u00e0 jour des R\u00e9glages affichait \u00ab \u00c0 jour \u2014 LityOS main-7b0ee95 \u00bb alors que rien n'\u00e9tait install\u00e9.",
+      "publishedAt": 1796324805000
+    },
     {
       "commit": "7b0ee95735ee32a565268f2f9af73a5aaedab4ad",
       "title": "Compositeur : sonde de la fence implicite des dmabuf clients",
@@ -79,12 +85,6 @@
       "title": "refactor: retirer gamescope et mangoapp h\u00e9rit\u00e9s de DroidDeck (PR 3/3)",
       "summary": "PR 3 du nettoyage des restes DroidDeck : gamescope et mangoapp (MangoHud).",
       "publishedAt": 1794998109000
-    },
-    {
-      "commit": "6b33b8e74694893e0c00dd87a9b51e4358f40aa2",
-      "title": "Konsole : profil par d\u00e9faut LityOS",
-      "summary": "Konsole affichait \u00ab Could not find '' \u00bb : konsolerc sans DefaultProfile et aucun .profile. lityos-desktop-branding cr\u00e9e LityOS.profile (/bin/bash) et pose DefaultProfile si absent, sans \u00e9craser l'existant. Test Python : testkonsoleprofile.py (4 OK en local). Pas de Kotlin touch\u00e9.",
-      "publishedAt": 1794602760000
     }
   ],
   "tests": [],
