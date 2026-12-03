@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796310766333,
+  "generatedAt": 1796322783225,
   "stable": null,
   "preview": {
-    "tag": "main-b0e6323",
-    "title": "Corrige le build main : SettingsApp extrait au d\u00e9marrage, test du dock",
-    "summary": "Le build main (run 47125895021) \u00e9choue sur deux points introduits par E2b :\n\u2022 SettingsApp.qml n'\u00e9tait pas dans la liste de SessionFiles : la v\u00e9rification \u00ab not extracted at session start \u00bb \u00e9choue dans testsessionassets et dans le job de compilation (le Kotlin lui-m\u00eame compile : BUILD SUCCESSFUL).\n\u2022 testshell cherchait l'ancienne ligne property bool dockEnabled: true.",
-    "commit": "b0e63238c3ba9d44f212817637fd4d8f9116c171",
+    "tag": "main-7b0ee95",
+    "title": "Compositeur : sonde de la fence implicite des dmabuf clients",
+    "summary": "Diagnostic seul, aucune attente ajout\u00e9e. \u00c0 chaque nouveau dmabuf d'un client, DMABUFIOCTLEXPORTSYNCFILE (lecture) puis poll sans attente ; toutes les 600 trames une ligne [perf] client fence over N commits: X already signalled, Y still pending, Z without a readable fence, et une ligne d'erreur avec l'errno la premi\u00e8re fois.",
+    "commit": "7b0ee95735ee32a565268f2f9af73a5aaedab4ad",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796310743000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-b0e6323",
+    "publishedAt": 1796322770000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-7b0ee95",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-b0e6323.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-b0e6323/LityOS-main-b0e6323.apk",
+        "name": "LityOS-main-7b0ee95.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-7b0ee95/LityOS-main-7b0ee95.apk",
         "size": 52144763,
-        "sha256": "c6221eb427eec7e63509a80c65caf6d0f68734af0461612d63001f4249469c70",
+        "sha256": "894af7c5de1066e65c9621016b67b351670934c2c07c42386f9d997c5e6d18fe",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "7b0ee95735ee32a565268f2f9af73a5aaedab4ad",
+      "title": "Compositeur : sonde de la fence implicite des dmabuf clients",
+      "summary": "Diagnostic seul, aucune attente ajout\u00e9e. \u00c0 chaque nouveau dmabuf d'un client, DMABUFIOCTLEXPORTSYNCFILE (lecture) puis poll sans attente ; toutes les 600 trames une ligne [perf] client fence over N commits: X already signalled, Y still pending, Z without a readable fence, et une ligne d'erreur avec l'errno la premi\u00e8re fois.",
+      "publishedAt": 1796322770000
+    },
     {
       "commit": "b0e63238c3ba9d44f212817637fd4d8f9116c171",
       "title": "Corrige le build main : SettingsApp extrait au d\u00e9marrage, test du dock",
