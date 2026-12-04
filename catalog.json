@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796400256710,
+  "generatedAt": 1796413025683,
   "stable": null,
   "preview": {
-    "tag": "main-d079ca0",
-    "title": "Compositeur : attendre la fence des dmabuf clients avant de les lire",
-    "summary": "Clignotement du shell quand on d\u00e9place une fen\u00eatre (RedMagic NP05J). La sonde client fence donne 77 \u00e0 90 % d'images de KWin encore en cours \u00e0 leur remise, fence lisible, et le chemin de copie les dessinait sans attendre.",
-    "commit": "d079ca0243399fa4adddb76c7bb7d84bf759537d",
+    "tag": "main-0878a1e",
+    "title": "Applis : \u00e9muler les liens durs pendant l'installation",
+    "summary": "Sur la tablette (APK main-d079ca0, runtime lityos-r1-rc7, 4 d\u00e9c. 2026), l'installation de Paseo \u00e9choue : npm ERR! code EPERM, syscall link dans /root/.npm/cacache. Android refuse les liens durs aux applications. apt passe par RootSpawner, qui lance proot avec --link2symlink ; la boutique d'applis ne le faisait pas.",
+    "commit": "0878a1ed88d5129026ee4efadecaf7453628b685",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796400243000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-d079ca0",
+    "publishedAt": 1796413012000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-0878a1e",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-d079ca0.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-d079ca0/LityOS-main-d079ca0.apk",
+        "name": "LityOS-main-0878a1e.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-0878a1e/LityOS-main-0878a1e.apk",
         "size": 52148859,
-        "sha256": "acb677686114713ee94a716dfda243e59c8a595ff99c4af30189e7d03b3844d6",
+        "sha256": "1a93e0fd6b6c6bba85d1806e14108e00f522ca7d980aed0a3db4245a9054ac5f",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "0878a1ed88d5129026ee4efadecaf7453628b685",
+      "title": "Applis : \u00e9muler les liens durs pendant l'installation",
+      "summary": "Sur la tablette (APK main-d079ca0, runtime lityos-r1-rc7, 4 d\u00e9c. 2026), l'installation de Paseo \u00e9choue : npm ERR! code EPERM, syscall link dans /root/.npm/cacache. Android refuse les liens durs aux applications. apt passe par RootSpawner, qui lance proot avec --link2symlink ; la boutique d'applis ne le faisait pas.",
+      "publishedAt": 1796413012000
+    },
     {
       "commit": "d079ca0243399fa4adddb76c7bb7d84bf759537d",
       "title": "Compositeur : attendre la fence des dmabuf clients avant de les lire",
@@ -79,12 +85,6 @@
       "title": "fix(decoration): nom de th\u00e8me Aurorae LityOS",
       "summary": "Aurorae 6.6.6 nomme un th\u00e8me QML par son identifiant KPackage (LityOS), sans pr\u00e9fixe (auroraesvg est r\u00e9serv\u00e9 aux th\u00e8mes SVG) ; avec l'ancien nom KWin retombait sur Plastik. lityos-desktop-mode \u00e9crit theme=LityOS (library inchang\u00e9e) et migre les entr\u00e9es d'\u00e9tat qui portent l'ancienne valeur. Tests mis \u00e0 jour + test de migration. Preuve : rapport de compatibilit\u00e9 (source auro",
       "publishedAt": 1795015901000
-    },
-    {
-      "commit": "e7b06308202b462c6c54ccc676d57120803c8bda",
-      "title": "feat(shell): dock d'applis en bas pour la tablette et le PC",
-      "summary": "Barre d'applis en bas, comme les maquettes bureau-paysage- et bureau-portrait-, dans tous les modes (classique, tablette, t\u00e9l\u00e9phone, portrait et paysage) : pilule de la couleur du cadre, applis \u00e9pingl\u00e9es et ouvertes, pastille sous les applis ouvertes (allong\u00e9e pour l'appli active), bouton grille qui ouvre/ferme le lanceur du bas.",
-      "publishedAt": 1795011105000
     }
   ],
   "tests": [],
