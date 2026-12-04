@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796324819975,
+  "generatedAt": 1796399146030,
   "stable": null,
   "preview": {
     "tag": "main-6969a50",
@@ -89,11 +89,11 @@
   ],
   "tests": [],
   "runtimeImage": {
-    "tag": "lityos-r1-rc6",
-    "version": "lityos-r1-rc6",
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/download/lityos-r1-rc6/lityos-r1-rc6.tar.zst",
-    "size": 290509253,
-    "sha256": "256e59114aa900406bf964e56d94614a5b84301d573b13af60ec66f1fa409c69",
+    "tag": "lityos-r1-rc7",
+    "version": "lityos-r1-rc7",
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/download/lityos-r1-rc7/lityos-r1-rc7.tar.zst",
+    "size": 303271015,
+    "sha256": "b0d983b09bb21a44b803b4786dc84e15da22fdb704ca5ee42488c08316305080",
     "prerelease": true
   },
   "drivers": [
