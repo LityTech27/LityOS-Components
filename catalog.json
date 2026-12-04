@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796399146030,
+  "generatedAt": 1796400256710,
   "stable": null,
   "preview": {
-    "tag": "main-6969a50",
-    "title": "R\u00e9glages : la page des mises \u00e0 jour dit pourquoi elle ne propose rien",
-    "summary": "Retour RedMagic : la page Mises \u00e0 jour des R\u00e9glages affichait \u00ab \u00c0 jour \u2014 LityOS main-7b0ee95 \u00bb alors que rien n'\u00e9tait install\u00e9.",
-    "commit": "6969a50bba2013a9858e934ece0e017a0726856a",
+    "tag": "main-d079ca0",
+    "title": "Compositeur : attendre la fence des dmabuf clients avant de les lire",
+    "summary": "Clignotement du shell quand on d\u00e9place une fen\u00eatre (RedMagic NP05J). La sonde client fence donne 77 \u00e0 90 % d'images de KWin encore en cours \u00e0 leur remise, fence lisible, et le chemin de copie les dessinait sans attendre.",
+    "commit": "d079ca0243399fa4adddb76c7bb7d84bf759537d",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796324805000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-6969a50",
+    "publishedAt": 1796400243000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-d079ca0",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-6969a50.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-6969a50/LityOS-main-6969a50.apk",
+        "name": "LityOS-main-d079ca0.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-d079ca0/LityOS-main-d079ca0.apk",
         "size": 52148859,
-        "sha256": "14438512b41366785d94b8d5e61c500cd313f42912ce464b0a6d562b99effa50",
+        "sha256": "acb677686114713ee94a716dfda243e59c8a595ff99c4af30189e7d03b3844d6",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "d079ca0243399fa4adddb76c7bb7d84bf759537d",
+      "title": "Compositeur : attendre la fence des dmabuf clients avant de les lire",
+      "summary": "Clignotement du shell quand on d\u00e9place une fen\u00eatre (RedMagic NP05J). La sonde client fence donne 77 \u00e0 90 % d'images de KWin encore en cours \u00e0 leur remise, fence lisible, et le chemin de copie les dessinait sans attendre.",
+      "publishedAt": 1796400243000
+    },
     {
       "commit": "6969a50bba2013a9858e934ece0e017a0726856a",
       "title": "R\u00e9glages : la page des mises \u00e0 jour dit pourquoi elle ne propose rien",
@@ -79,12 +85,6 @@
       "title": "feat(shell): dock d'applis en bas pour la tablette et le PC",
       "summary": "Barre d'applis en bas, comme les maquettes bureau-paysage- et bureau-portrait-, dans tous les modes (classique, tablette, t\u00e9l\u00e9phone, portrait et paysage) : pilule de la couleur du cadre, applis \u00e9pingl\u00e9es et ouvertes, pastille sous les applis ouvertes (allong\u00e9e pour l'appli active), bouton grille qui ouvre/ferme le lanceur du bas.",
       "publishedAt": 1795011105000
-    },
-    {
-      "commit": "efe43b80a22a2b21c2ba34deb01f73b9e57b6242",
-      "title": "refactor: retirer gamescope et mangoapp h\u00e9rit\u00e9s de DroidDeck (PR 3/3)",
-      "summary": "PR 3 du nettoyage des restes DroidDeck : gamescope et mangoapp (MangoHud).",
-      "publishedAt": 1794998109000
     }
   ],
   "tests": [],
