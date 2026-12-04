@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796413025683,
+  "generatedAt": 1796416455901,
   "stable": null,
   "preview": {
-    "tag": "main-0878a1e",
-    "title": "Applis : \u00e9muler les liens durs pendant l'installation",
-    "summary": "Sur la tablette (APK main-d079ca0, runtime lityos-r1-rc7, 4 d\u00e9c. 2026), l'installation de Paseo \u00e9choue : npm ERR! code EPERM, syscall link dans /root/.npm/cacache. Android refuse les liens durs aux applications. apt passe par RootSpawner, qui lance proot avec --link2symlink ; la boutique d'applis ne le faisait pas.",
-    "commit": "0878a1ed88d5129026ee4efadecaf7453628b685",
+    "tag": "main-e335c5e",
+    "title": "Applis : \u00e9viter la course de npm pendant l'installation de Paseo",
+    "summary": "Apr\u00e8s #179 (APK main-0878a1e, tablette, 4 d\u00e9c. 2026), npm install de Paseo \u00e9choue en ENOENT, syscall rename dans /root/.npm/cacache.",
+    "commit": "e335c5ee13874b0db5719d30eded906fa12272ee",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796413012000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-0878a1e",
+    "publishedAt": 1796416441000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-e335c5e",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-0878a1e.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-0878a1e/LityOS-main-0878a1e.apk",
+        "name": "LityOS-main-e335c5e.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-e335c5e/LityOS-main-e335c5e.apk",
         "size": 52148859,
-        "sha256": "1a93e0fd6b6c6bba85d1806e14108e00f522ca7d980aed0a3db4245a9054ac5f",
+        "sha256": "1507bc5b6fce4aaa37a33fbbec7bd7cb30383478d091e5d2b81853e2db79fa10",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "e335c5ee13874b0db5719d30eded906fa12272ee",
+      "title": "Applis : \u00e9viter la course de npm pendant l'installation de Paseo",
+      "summary": "Apr\u00e8s #179 (APK main-0878a1e, tablette, 4 d\u00e9c. 2026), npm install de Paseo \u00e9choue en ENOENT, syscall rename dans /root/.npm/cacache.",
+      "publishedAt": 1796416441000
+    },
     {
       "commit": "0878a1ed88d5129026ee4efadecaf7453628b685",
       "title": "Applis : \u00e9muler les liens durs pendant l'installation",
@@ -79,12 +85,6 @@
       "title": "feat(desktop): d\u00e9coration LityOS par d\u00e9faut en bureau classique",
       "summary": "La d\u00e9coration de fen\u00eatres LityOS (paquet KWin usr/share/kwin/decorations/LityOS) devient le choix par d\u00e9faut en bureau classique, comme d\u00e9j\u00e0 en tablette et en t\u00e9l\u00e9phone. Aucun fichier \u00e0 cr\u00e9er.",
       "publishedAt": 1795540678000
-    },
-    {
-      "commit": "03760bd71ddb27643bff21c6db0e58037d68c110",
-      "title": "fix(decoration): nom de th\u00e8me Aurorae LityOS",
-      "summary": "Aurorae 6.6.6 nomme un th\u00e8me QML par son identifiant KPackage (LityOS), sans pr\u00e9fixe (auroraesvg est r\u00e9serv\u00e9 aux th\u00e8mes SVG) ; avec l'ancien nom KWin retombait sur Plastik. lityos-desktop-mode \u00e9crit theme=LityOS (library inchang\u00e9e) et migre les entr\u00e9es d'\u00e9tat qui portent l'ancienne valeur. Tests mis \u00e0 jour + test de migration. Preuve : rapport de compatibilit\u00e9 (source auro",
-      "publishedAt": 1795015901000
     }
   ],
   "tests": [],
