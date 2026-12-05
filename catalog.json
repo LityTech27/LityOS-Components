@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796416455901,
+  "generatedAt": 1796479549675,
   "stable": null,
   "preview": {
-    "tag": "main-e335c5e",
-    "title": "Applis : \u00e9viter la course de npm pendant l'installation de Paseo",
-    "summary": "Apr\u00e8s #179 (APK main-0878a1e, tablette, 4 d\u00e9c. 2026), npm install de Paseo \u00e9choue en ENOENT, syscall rename dans /root/.npm/cacache.",
-    "commit": "e335c5ee13874b0db5719d30eded906fa12272ee",
+    "tag": "main-0574af9",
+    "title": "CI : tests unitaires ind\u00e9pendants des limites de Maven Central",
+    "summary": "Le run 47418942339 (PR #181) a perdu 33 tests sur 1194 : repo1.maven.org a r\u00e9pondu HTTP 429 au t\u00e9l\u00e9chargeur de Robolectric pour android-all-instrumented (SDK 33 et 34).",
+    "commit": "0574af90f3ca4939a2e88dec3183dd0497b49386",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796416441000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-e335c5e",
+    "publishedAt": 1796479535000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-0574af9",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-e335c5e.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-e335c5e/LityOS-main-e335c5e.apk",
-        "size": 52148859,
-        "sha256": "1507bc5b6fce4aaa37a33fbbec7bd7cb30383478d091e5d2b81853e2db79fa10",
+        "name": "LityOS-main-0574af9.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-0574af9/LityOS-main-0574af9.apk",
+        "size": 52152955,
+        "sha256": "487faff6e10963d44e3bbc5937593d9acd4665594f15e0f31f0a30a3dae97443",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "0574af90f3ca4939a2e88dec3183dd0497b49386",
+      "title": "CI : tests unitaires ind\u00e9pendants des limites de Maven Central",
+      "summary": "Le run 47418942339 (PR #181) a perdu 33 tests sur 1194 : repo1.maven.org a r\u00e9pondu HTTP 429 au t\u00e9l\u00e9chargeur de Robolectric pour android-all-instrumented (SDK 33 et 34).",
+      "publishedAt": 1796479535000
+    },
     {
       "commit": "e335c5ee13874b0db5719d30eded906fa12272ee",
       "title": "Applis : \u00e9viter la course de npm pendant l'installation de Paseo",
@@ -79,12 +85,6 @@
       "title": "feat(apps): page Applis avec catalogue ferm\u00e9 (Firefox, Claude Code, Paseo bient\u00f4t)",
       "summary": "Page \u00ab Applis \u00bb dans les R\u00e9glages (carte sur l'accueil) : un catalogue ferm\u00e9 de trois applis, sans d\u00e9p\u00f4t personnalis\u00e9 ni AddAppDialog.",
       "publishedAt": 1795626608000
-    },
-    {
-      "commit": "ffa37255ddc859ff9c6f8da9f215e5b99da52dfd",
-      "title": "feat(desktop): d\u00e9coration LityOS par d\u00e9faut en bureau classique",
-      "summary": "La d\u00e9coration de fen\u00eatres LityOS (paquet KWin usr/share/kwin/decorations/LityOS) devient le choix par d\u00e9faut en bureau classique, comme d\u00e9j\u00e0 en tablette et en t\u00e9l\u00e9phone. Aucun fichier \u00e0 cr\u00e9er.",
-      "publishedAt": 1795540678000
     }
   ],
   "tests": [],
