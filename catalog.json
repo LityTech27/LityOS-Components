@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796479549675,
+  "generatedAt": 1796489221857,
   "stable": null,
   "preview": {
-    "tag": "main-0574af9",
-    "title": "CI : tests unitaires ind\u00e9pendants des limites de Maven Central",
-    "summary": "Le run 47418942339 (PR #181) a perdu 33 tests sur 1194 : repo1.maven.org a r\u00e9pondu HTTP 429 au t\u00e9l\u00e9chargeur de Robolectric pour android-all-instrumented (SDK 33 et 34).",
-    "commit": "0574af90f3ca4939a2e88dec3183dd0497b49386",
+    "tag": "main-8a8298c",
+    "title": "Compositeur : prototype avec le shell et essai optionnel (E3.3)",
+    "summary": "\u00c9tape E3.3 du compositeur : un prototype mesurable. KWin reste la session par d\u00e9faut.",
+    "commit": "8a8298c5d7f27239266613abcfc71ecef76413a2",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796479535000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-0574af9",
+    "publishedAt": 1796489207000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-8a8298c",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-0574af9.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-0574af9/LityOS-main-0574af9.apk",
-        "size": 52152955,
-        "sha256": "487faff6e10963d44e3bbc5937593d9acd4665594f15e0f31f0a30a3dae97443",
+        "name": "LityOS-main-8a8298c.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-8a8298c/LityOS-main-8a8298c.apk",
+        "size": 52153049,
+        "sha256": "a6631d8e9f6c87541e3af79e367a2c135994a1d945e81542e9410aec011e46ea",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "8a8298c5d7f27239266613abcfc71ecef76413a2",
+      "title": "Compositeur : prototype avec le shell et essai optionnel (E3.3)",
+      "summary": "\u00c9tape E3.3 du compositeur : un prototype mesurable. KWin reste la session par d\u00e9faut.",
+      "publishedAt": 1796489207000
+    },
     {
       "commit": "0574af90f3ca4939a2e88dec3183dd0497b49386",
       "title": "CI : tests unitaires ind\u00e9pendants des limites de Maven Central",
@@ -79,12 +85,6 @@
       "title": "fix(desktop): fen\u00eatres tactiles (petites, d\u00e9pla\u00e7ables, redimensionnables) et retrait des gestes propres \u00e0 LityOS",
       "summary": "| Sympt\u00f4me | Cause | Statut |\n|---|---|---|\n| Les applis s'ouvrent agrandies | lityos-desktop-mode, r\u00e8gle lityos-phone : maximizehorizrule=2 / maximizevertrule=2 (forc\u00e9). render-probe.log : mode=phone. | Prouv\u00e9 |\n| Maintenir la barre puis glisser ne d\u00e9place pas | DirectTouchHold.kt : apr\u00e8s le d\u00e9lai d'appui long, un clic droit part, puis if (held) return true avale tous les mouvements. | Prouv\u00e9 dan",
       "publishedAt": 1795718778000
-    },
-    {
-      "commit": "c20e913655719a13b4ed645a3abfdb8ed1347d67",
-      "title": "feat(apps): page Applis avec catalogue ferm\u00e9 (Firefox, Claude Code, Paseo bient\u00f4t)",
-      "summary": "Page \u00ab Applis \u00bb dans les R\u00e9glages (carte sur l'accueil) : un catalogue ferm\u00e9 de trois applis, sans d\u00e9p\u00f4t personnalis\u00e9 ni AddAppDialog.",
-      "publishedAt": 1795626608000
     }
   ],
   "tests": [],
