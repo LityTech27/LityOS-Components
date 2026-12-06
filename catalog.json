@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796588658444,
+  "generatedAt": 1796589789550,
   "stable": null,
   "preview": {
-    "tag": "main-8a8298c",
-    "title": "Compositeur : prototype avec le shell et essai optionnel (E3.3)",
-    "summary": "\u00c9tape E3.3 du compositeur : un prototype mesurable. KWin reste la session par d\u00e9faut.",
-    "commit": "8a8298c5d7f27239266613abcfc71ecef76413a2",
+    "tag": "main-b6657f2",
+    "title": "Runtime : sources vendoris\u00e9es des crates de lityos-comp jointes \u00e0 la release (E4.4)",
+    "summary": "GPL-3.0 \u00a76 pour les crates Rust de lityos-comp. build-lityos-comp.sh fait cargo vendor --locked et produit lityos-comp-vendor.tar.gz (arbre vendor/ + README-VENDOR), \u00e0 c\u00f4t\u00e9 du deb. L'\u00e9tape \u00ab Publish \u00bb de build-ubuntu-runtime.yml ajoute sa somme \u00e0 SHA256SUMS.txt et le joint \u00e0 la release du runtime, quand il existe. Si cargo vendor \u00e9choue, le script \u00e9choue : pas de binai",
+    "commit": "b6657f2562488cfb11c8fece89aa18e0100f8b5e",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796489207000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-8a8298c",
+    "publishedAt": 1796589777000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-b6657f2",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-8a8298c.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-8a8298c/LityOS-main-8a8298c.apk",
-        "size": 52153049,
-        "sha256": "a6631d8e9f6c87541e3af79e367a2c135994a1d945e81542e9410aec011e46ea",
+        "name": "LityOS-main-b6657f2.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-b6657f2/LityOS-main-b6657f2.apk",
+        "size": 52157145,
+        "sha256": "099284a234335a851db96efffaa16dae37a600bd429503fc6761259ca04208f8",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "b6657f2562488cfb11c8fece89aa18e0100f8b5e",
+      "title": "Runtime : sources vendoris\u00e9es des crates de lityos-comp jointes \u00e0 la release (E4.4)",
+      "summary": "GPL-3.0 \u00a76 pour les crates Rust de lityos-comp. build-lityos-comp.sh fait cargo vendor --locked et produit lityos-comp-vendor.tar.gz (arbre vendor/ + README-VENDOR), \u00e0 c\u00f4t\u00e9 du deb. L'\u00e9tape \u00ab Publish \u00bb de build-ubuntu-runtime.yml ajoute sa somme \u00e0 SHA256SUMS.txt et le joint \u00e0 la release du runtime, quand il existe. Si cargo vendor \u00e9choue, le script \u00e9choue : pas de binai",
+      "publishedAt": 1796589777000
+    },
     {
       "commit": "8a8298c5d7f27239266613abcfc71ecef76413a2",
       "title": "Compositeur : prototype avec le shell et essai optionnel (E3.3)",
@@ -79,12 +85,6 @@
       "title": "fix(desktop): th\u00e8me KDE de plateforme pour les applis Qt, sonde de diagnostic, noms des espaces",
       "summary": "Retour d'appareil du 29 nov. 2026 (RedMagic Astra, mode t\u00e9l\u00e9phone) : desktop-theme.log indique scheme=LityOS (fond de fen\u00eatre 27,28,31), mais System Settings, Dolphin et la barre d'outils de Konsole s'affichent en clair. Les maquettes lityos-theme-linux (dolphin, reglages, konsole) montrent ces applis en sombre.",
       "publishedAt": 1796172914000
-    },
-    {
-      "commit": "12ece12a504107ec080ae297ac5af4c93c362c3d",
-      "title": "fix(desktop): fen\u00eatres tactiles (petites, d\u00e9pla\u00e7ables, redimensionnables) et retrait des gestes propres \u00e0 LityOS",
-      "summary": "| Sympt\u00f4me | Cause | Statut |\n|---|---|---|\n| Les applis s'ouvrent agrandies | lityos-desktop-mode, r\u00e8gle lityos-phone : maximizehorizrule=2 / maximizevertrule=2 (forc\u00e9). render-probe.log : mode=phone. | Prouv\u00e9 |\n| Maintenir la barre puis glisser ne d\u00e9place pas | DirectTouchHold.kt : apr\u00e8s le d\u00e9lai d'appui long, un clic droit part, puis if (held) return true avale tous les mouvements. | Prouv\u00e9 dan",
-      "publishedAt": 1795718778000
     }
   ],
   "tests": [],
