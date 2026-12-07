@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796589789550,
+  "generatedAt": 1796666190543,
   "stable": null,
   "preview": {
-    "tag": "main-b6657f2",
-    "title": "Runtime : sources vendoris\u00e9es des crates de lityos-comp jointes \u00e0 la release (E4.4)",
-    "summary": "GPL-3.0 \u00a76 pour les crates Rust de lityos-comp. build-lityos-comp.sh fait cargo vendor --locked et produit lityos-comp-vendor.tar.gz (arbre vendor/ + README-VENDOR), \u00e0 c\u00f4t\u00e9 du deb. L'\u00e9tape \u00ab Publish \u00bb de build-ubuntu-runtime.yml ajoute sa somme \u00e0 SHA256SUMS.txt et le joint \u00e0 la release du runtime, quand il existe. Si cargo vendor \u00e9choue, le script \u00e9choue : pas de binai",
-    "commit": "b6657f2562488cfb11c8fece89aa18e0100f8b5e",
+    "tag": "main-88fbdee",
+    "title": "Fond d'\u00e9cran sous le compositeur LityOS",
+    "summary": "Sous lityos-comp il n'y a pas de plasmashell : le bureau restait uni (vu sur la tablette, runtime rc9).",
+    "commit": "88fbdee6ad45e3c2ecdd3a54ed38b45364e94a8a",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796589777000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-b6657f2",
+    "publishedAt": 1796666176000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-88fbdee",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-b6657f2.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-b6657f2/LityOS-main-b6657f2.apk",
-        "size": 52157145,
-        "sha256": "099284a234335a851db96efffaa16dae37a600bd429503fc6761259ca04208f8",
+        "name": "LityOS-main-88fbdee.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-88fbdee/LityOS-main-88fbdee.apk",
+        "size": 52157248,
+        "sha256": "0bae5379cfe4420b534755486eae0f9a5adbf0c8e901e602a9cfb65108056d7d",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "88fbdee6ad45e3c2ecdd3a54ed38b45364e94a8a",
+      "title": "Fond d'\u00e9cran sous le compositeur LityOS",
+      "summary": "Sous lityos-comp il n'y a pas de plasmashell : le bureau restait uni (vu sur la tablette, runtime rc9).",
+      "publishedAt": 1796666176000
+    },
     {
       "commit": "b6657f2562488cfb11c8fece89aa18e0100f8b5e",
       "title": "Runtime : sources vendoris\u00e9es des crates de lityos-comp jointes \u00e0 la release (E4.4)",
@@ -79,12 +85,6 @@
       "title": "Corrige le build main : SettingsApp extrait au d\u00e9marrage, test du dock",
       "summary": "Le build main (run 47125895021) \u00e9choue sur deux points introduits par E2b :\n\u2022 SettingsApp.qml n'\u00e9tait pas dans la liste de SessionFiles : la v\u00e9rification \u00ab not extracted at session start \u00bb \u00e9choue dans testsessionassets et dans le job de compilation (le Kotlin lui-m\u00eame compile : BUILD SUCCESSFUL).\n\u2022 testshell cherchait l'ancienne ligne property bool dockEnabled: true.",
       "publishedAt": 1796310743000
-    },
-    {
-      "commit": "4becca0d3a197564f84eafe0d067900088a42c30",
-      "title": "fix(desktop): th\u00e8me KDE de plateforme pour les applis Qt, sonde de diagnostic, noms des espaces",
-      "summary": "Retour d'appareil du 29 nov. 2026 (RedMagic Astra, mode t\u00e9l\u00e9phone) : desktop-theme.log indique scheme=LityOS (fond de fen\u00eatre 27,28,31), mais System Settings, Dolphin et la barre d'outils de Konsole s'affichent en clair. Les maquettes lityos-theme-linux (dolphin, reglages, konsole) montrent ces applis en sombre.",
-      "publishedAt": 1796172914000
     }
   ],
   "tests": [],
