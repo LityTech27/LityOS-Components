@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796923280851,
+  "generatedAt": 1796924226752,
   "stable": null,
   "preview": {
-    "tag": "main-684005d",
-    "title": "lityos-comp : presse-papiers partag\u00e9 avec Android",
-    "summary": "Copier-coller de texte entre Android et le bureau avec lityos-comp, par le zwlrdatacontrol du compositeur de l'app.",
-    "commit": "684005dcc61f4ef9eba2a9dd1b76e2279abcf0ec",
+    "tag": "main-49e51f3",
+    "title": "Shell sous lityos-comp : d\u00e9connexion et verrouillage",
+    "summary": "Relev\u00e9 du son et des services sans Plasma (\u00e9tape suivante du plan, lityos-comp).",
+    "commit": "49e51f3b91f1c0c72df3c8e9e1385422354be924",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796918405000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-684005d",
+    "publishedAt": 1796924214000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-49e51f3",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-684005d.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-684005d/LityOS-main-684005d.apk",
-        "size": 52157248,
-        "sha256": "f4ba6e5fc19e8abb2ad8647c717a06b0229fcca93e23faf9b86a19c1fc3e1539",
+        "name": "LityOS-main-49e51f3.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-49e51f3/LityOS-main-49e51f3.apk",
+        "size": 52161344,
+        "sha256": "3d4e906d8a380009d59832682ecd898d3d7064e98cc1a373192f3fefef6d01aa",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "49e51f3b91f1c0c72df3c8e9e1385422354be924",
+      "title": "Shell sous lityos-comp : d\u00e9connexion et verrouillage",
+      "summary": "Relev\u00e9 du son et des services sans Plasma (\u00e9tape suivante du plan, lityos-comp).",
+      "publishedAt": 1796924214000
+    },
     {
       "commit": "684005dcc61f4ef9eba2a9dd1b76e2279abcf0ec",
       "title": "lityos-comp : presse-papiers partag\u00e9 avec Android",
@@ -79,12 +85,6 @@
       "title": "R\u00e9glages : la page des mises \u00e0 jour dit pourquoi elle ne propose rien",
       "summary": "Retour RedMagic : la page Mises \u00e0 jour des R\u00e9glages affichait \u00ab \u00c0 jour \u2014 LityOS main-7b0ee95 \u00bb alors que rien n'\u00e9tait install\u00e9.",
       "publishedAt": 1796324805000
-    },
-    {
-      "commit": "7b0ee95735ee32a565268f2f9af73a5aaedab4ad",
-      "title": "Compositeur : sonde de la fence implicite des dmabuf clients",
-      "summary": "Diagnostic seul, aucune attente ajout\u00e9e. \u00c0 chaque nouveau dmabuf d'un client, DMABUFIOCTLEXPORTSYNCFILE (lecture) puis poll sans attente ; toutes les 600 trames une ligne [perf] client fence over N commits: X already signalled, Y still pending, Z without a readable fence, et une ligne d'erreur avec l'errno la premi\u00e8re fois.",
-      "publishedAt": 1796322770000
     }
   ],
   "tests": [],
