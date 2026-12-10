@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796666190543,
+  "generatedAt": 1796918421332,
   "stable": null,
   "preview": {
-    "tag": "main-88fbdee",
-    "title": "Fond d'\u00e9cran sous le compositeur LityOS",
-    "summary": "Sous lityos-comp il n'y a pas de plasmashell : le bureau restait uni (vu sur la tablette, runtime rc9).",
-    "commit": "88fbdee6ad45e3c2ecdd3a54ed38b45364e94a8a",
+    "tag": "main-684005d",
+    "title": "lityos-comp : presse-papiers partag\u00e9 avec Android",
+    "summary": "Copier-coller de texte entre Android et le bureau avec lityos-comp, par le zwlrdatacontrol du compositeur de l'app.",
+    "commit": "684005dcc61f4ef9eba2a9dd1b76e2279abcf0ec",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796666176000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-88fbdee",
+    "publishedAt": 1796918405000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-684005d",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-88fbdee.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-88fbdee/LityOS-main-88fbdee.apk",
+        "name": "LityOS-main-684005d.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-684005d/LityOS-main-684005d.apk",
         "size": 52157248,
-        "sha256": "0bae5379cfe4420b534755486eae0f9a5adbf0c8e901e602a9cfb65108056d7d",
+        "sha256": "f4ba6e5fc19e8abb2ad8647c717a06b0229fcca93e23faf9b86a19c1fc3e1539",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "684005dcc61f4ef9eba2a9dd1b76e2279abcf0ec",
+      "title": "lityos-comp : presse-papiers partag\u00e9 avec Android",
+      "summary": "Copier-coller de texte entre Android et le bureau avec lityos-comp, par le zwlrdatacontrol du compositeur de l'app.",
+      "publishedAt": 1796918405000
+    },
     {
       "commit": "88fbdee6ad45e3c2ecdd3a54ed38b45364e94a8a",
       "title": "Fond d'\u00e9cran sous le compositeur LityOS",
@@ -79,12 +85,6 @@
       "title": "Compositeur : sonde de la fence implicite des dmabuf clients",
       "summary": "Diagnostic seul, aucune attente ajout\u00e9e. \u00c0 chaque nouveau dmabuf d'un client, DMABUFIOCTLEXPORTSYNCFILE (lecture) puis poll sans attente ; toutes les 600 trames une ligne [perf] client fence over N commits: X already signalled, Y still pending, Z without a readable fence, et une ligne d'erreur avec l'errno la premi\u00e8re fois.",
       "publishedAt": 1796322770000
-    },
-    {
-      "commit": "b0e63238c3ba9d44f212817637fd4d8f9116c171",
-      "title": "Corrige le build main : SettingsApp extrait au d\u00e9marrage, test du dock",
-      "summary": "Le build main (run 47125895021) \u00e9choue sur deux points introduits par E2b :\n\u2022 SettingsApp.qml n'\u00e9tait pas dans la liste de SessionFiles : la v\u00e9rification \u00ab not extracted at session start \u00bb \u00e9choue dans testsessionassets et dans le job de compilation (le Kotlin lui-m\u00eame compile : BUILD SUCCESSFUL).\n\u2022 testshell cherchait l'ancienne ligne property bool dockEnabled: true.",
-      "publishedAt": 1796310743000
     }
   ],
   "tests": [],
