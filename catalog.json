@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796995802130,
+  "generatedAt": 1797007409953,
   "stable": null,
   "preview": {
-    "tag": "main-c634e10",
-    "title": "Clavier : texte en composition avant les touches qui suivent",
-    "summary": "D\u00e9faut vu sur la tablette sous lityos-comp (10 d\u00e9c.) : \u00ab which wl-copy \u00bb, tap\u00e9 par ADB pendant que le clavier Android s'ouvrait, est arriv\u00e9 dans Konsole en \u00ab whi chwl-copy \u00bb. Non reproduit en 15 essais ensuite (le clavier ne se rouvrait pas).",
-    "commit": "c634e10f9477bc37833e7958d203305cfdd4ae03",
+    "tag": "main-e130b19",
+    "title": "lityos-comp : d\u00e9coration serveur pour GTK 3 et Firefox",
+    "summary": "Sur la tablette (runtime rc10, sous lityos-comp), Firefox dessine sa propre barre de titre (\u00ab Mozilla Firefox \u00bb, petits boutons GTK) au lieu de la barre LityOS ; son bouton agrandir n'a rien fait. GTKCSD=0 et MOZGTKTITLEBARDECORATION=system sont bien pos\u00e9s dans la session (v\u00e9rifi\u00e9 dans Konsole).",
+    "commit": "e130b194daf1ba08602d05eb9e9993165f6ec7c5",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796995781000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-c634e10",
+    "publishedAt": 1797007389000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-e130b19",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-c634e10.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-c634e10/LityOS-main-c634e10.apk",
+        "name": "LityOS-main-e130b19.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-e130b19/LityOS-main-e130b19.apk",
         "size": 52161344,
-        "sha256": "8cf34023ac9439b65902caa3a91294e8bf3206b38615410d220e80784de4d0f5",
+        "sha256": "bce7a5c4c13e042bc5b2b2522b08f8fbbc0a40fd1150f8a07319b10311dde552",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "e130b194daf1ba08602d05eb9e9993165f6ec7c5",
+      "title": "lityos-comp : d\u00e9coration serveur pour GTK 3 et Firefox",
+      "summary": "Sur la tablette (runtime rc10, sous lityos-comp), Firefox dessine sa propre barre de titre (\u00ab Mozilla Firefox \u00bb, petits boutons GTK) au lieu de la barre LityOS ; son bouton agrandir n'a rien fait. GTKCSD=0 et MOZGTKTITLEBARDECORATION=system sont bien pos\u00e9s dans la session (v\u00e9rifi\u00e9 dans Konsole).",
+      "publishedAt": 1797007389000
+    },
     {
       "commit": "c634e10f9477bc37833e7958d203305cfdd4ae03",
       "title": "Clavier : texte en composition avant les touches qui suivent",
@@ -79,12 +85,6 @@
       "title": "Applis : \u00e9muler les liens durs pendant l'installation",
       "summary": "Sur la tablette (APK main-d079ca0, runtime lityos-r1-rc7, 4 d\u00e9c. 2026), l'installation de Paseo \u00e9choue : npm ERR! code EPERM, syscall link dans /root/.npm/cacache. Android refuse les liens durs aux applications. apt passe par RootSpawner, qui lance proot avec --link2symlink ; la boutique d'applis ne le faisait pas.",
       "publishedAt": 1796413012000
-    },
-    {
-      "commit": "d079ca0243399fa4adddb76c7bb7d84bf759537d",
-      "title": "Compositeur : attendre la fence des dmabuf clients avant de les lire",
-      "summary": "Clignotement du shell quand on d\u00e9place une fen\u00eatre (RedMagic NP05J). La sonde client fence donne 77 \u00e0 90 % d'images de KWin encore en cours \u00e0 leur remise, fence lisible, et le chemin de copie les dessinait sans attendre.",
-      "publishedAt": 1796400243000
     }
   ],
   "tests": [],
