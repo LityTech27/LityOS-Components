@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1796924226752,
+  "generatedAt": 1796995802130,
   "stable": null,
   "preview": {
-    "tag": "main-49e51f3",
-    "title": "Shell sous lityos-comp : d\u00e9connexion et verrouillage",
-    "summary": "Relev\u00e9 du son et des services sans Plasma (\u00e9tape suivante du plan, lityos-comp).",
-    "commit": "49e51f3b91f1c0c72df3c8e9e1385422354be924",
+    "tag": "main-c634e10",
+    "title": "Clavier : texte en composition avant les touches qui suivent",
+    "summary": "D\u00e9faut vu sur la tablette sous lityos-comp (10 d\u00e9c.) : \u00ab which wl-copy \u00bb, tap\u00e9 par ADB pendant que le clavier Android s'ouvrait, est arriv\u00e9 dans Konsole en \u00ab whi chwl-copy \u00bb. Non reproduit en 15 essais ensuite (le clavier ne se rouvrait pas).",
+    "commit": "c634e10f9477bc37833e7958d203305cfdd4ae03",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1796924214000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-49e51f3",
+    "publishedAt": 1796995781000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-c634e10",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-49e51f3.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-49e51f3/LityOS-main-49e51f3.apk",
+        "name": "LityOS-main-c634e10.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-c634e10/LityOS-main-c634e10.apk",
         "size": 52161344,
-        "sha256": "3d4e906d8a380009d59832682ecd898d3d7064e98cc1a373192f3fefef6d01aa",
+        "sha256": "8cf34023ac9439b65902caa3a91294e8bf3206b38615410d220e80784de4d0f5",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "c634e10f9477bc37833e7958d203305cfdd4ae03",
+      "title": "Clavier : texte en composition avant les touches qui suivent",
+      "summary": "D\u00e9faut vu sur la tablette sous lityos-comp (10 d\u00e9c.) : \u00ab which wl-copy \u00bb, tap\u00e9 par ADB pendant que le clavier Android s'ouvrait, est arriv\u00e9 dans Konsole en \u00ab whi chwl-copy \u00bb. Non reproduit en 15 essais ensuite (le clavier ne se rouvrait pas).",
+      "publishedAt": 1796995781000
+    },
     {
       "commit": "49e51f3b91f1c0c72df3c8e9e1385422354be924",
       "title": "Shell sous lityos-comp : d\u00e9connexion et verrouillage",
@@ -79,12 +85,6 @@
       "title": "Compositeur : attendre la fence des dmabuf clients avant de les lire",
       "summary": "Clignotement du shell quand on d\u00e9place une fen\u00eatre (RedMagic NP05J). La sonde client fence donne 77 \u00e0 90 % d'images de KWin encore en cours \u00e0 leur remise, fence lisible, et le chemin de copie les dessinait sans attendre.",
       "publishedAt": 1796400243000
-    },
-    {
-      "commit": "6969a50bba2013a9858e934ece0e017a0726856a",
-      "title": "R\u00e9glages : la page des mises \u00e0 jour dit pourquoi elle ne propose rien",
-      "summary": "Retour RedMagic : la page Mises \u00e0 jour des R\u00e9glages affichait \u00ab \u00c0 jour \u2014 LityOS main-7b0ee95 \u00bb alors que rien n'\u00e9tait install\u00e9.",
-      "publishedAt": 1796324805000
     }
   ],
   "tests": [],
