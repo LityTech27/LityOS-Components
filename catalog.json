@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1797012907699,
+  "generatedAt": 1797095901917,
   "stable": null,
   "preview": {
-    "tag": "main-e130b19",
-    "title": "lityos-comp : d\u00e9coration serveur pour GTK 3 et Firefox",
-    "summary": "Sur la tablette (runtime rc10, sous lityos-comp), Firefox dessine sa propre barre de titre (\u00ab Mozilla Firefox \u00bb, petits boutons GTK) au lieu de la barre LityOS ; son bouton agrandir n'a rien fait. GTKCSD=0 et MOZGTKTITLEBARDECORATION=system sont bien pos\u00e9s dans la session (v\u00e9rifi\u00e9 dans Konsole).",
-    "commit": "e130b194daf1ba08602d05eb9e9993165f6ec7c5",
+    "tag": "main-47343b9",
+    "title": "LityOS Fichiers : gestionnaire de fichiers \u00e0 la place de Dolphin",
+    "summary": "\u00c9tape 3 du plan \u00ab V1 puis sans KDE \u00bb.",
+    "commit": "47343b9f4a4d3d710f0f0e6da9abdfe9f2650f4c",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1797007389000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-e130b19",
+    "publishedAt": 1797095888000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-47343b9",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-e130b19.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-e130b19/LityOS-main-e130b19.apk",
-        "size": 52161344,
-        "sha256": "bce7a5c4c13e042bc5b2b2522b08f8fbbc0a40fd1150f8a07319b10311dde552",
+        "name": "LityOS-main-47343b9.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-47343b9/LityOS-main-47343b9.apk",
+        "size": 52183433,
+        "sha256": "5c12fabfb654f9813288d230c349eb2c5c90a098d25b121d8cd584b32afd87e3",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "47343b9f4a4d3d710f0f0e6da9abdfe9f2650f4c",
+      "title": "LityOS Fichiers : gestionnaire de fichiers \u00e0 la place de Dolphin",
+      "summary": "\u00c9tape 3 du plan \u00ab V1 puis sans KDE \u00bb.",
+      "publishedAt": 1797095888000
+    },
     {
       "commit": "e130b194daf1ba08602d05eb9e9993165f6ec7c5",
       "title": "lityos-comp : d\u00e9coration serveur pour GTK 3 et Firefox",
@@ -79,12 +85,6 @@
       "title": "Applis : \u00e9viter la course de npm pendant l'installation de Paseo",
       "summary": "Apr\u00e8s #179 (APK main-0878a1e, tablette, 4 d\u00e9c. 2026), npm install de Paseo \u00e9choue en ENOENT, syscall rename dans /root/.npm/cacache.",
       "publishedAt": 1796416441000
-    },
-    {
-      "commit": "0878a1ed88d5129026ee4efadecaf7453628b685",
-      "title": "Applis : \u00e9muler les liens durs pendant l'installation",
-      "summary": "Sur la tablette (APK main-d079ca0, runtime lityos-r1-rc7, 4 d\u00e9c. 2026), l'installation de Paseo \u00e9choue : npm ERR! code EPERM, syscall link dans /root/.npm/cacache. Android refuse les liens durs aux applications. apt passe par RootSpawner, qui lance proot avec --link2symlink ; la boutique d'applis ne le faisait pas.",
-      "publishedAt": 1796413012000
     }
   ],
   "tests": [],
