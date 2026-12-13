@@ -1,24 +1,24 @@
 {
   "schema": 1,
   "repo": "LityTech27/LityOS-Components",
-  "generatedAt": 1797095901917,
+  "generatedAt": 1797164429085,
   "stable": null,
   "preview": {
-    "tag": "main-47343b9",
-    "title": "LityOS Fichiers : gestionnaire de fichiers \u00e0 la place de Dolphin",
-    "summary": "\u00c9tape 3 du plan \u00ab V1 puis sans KDE \u00bb.",
-    "commit": "47343b9f4a4d3d710f0f0e6da9abdfe9f2650f4c",
+    "tag": "main-0608baf",
+    "title": "V1 : correctifs, applis LityOS et retrait de KDE",
+    "summary": "Correctifs V1 puis retrait de KDE, dans une seule PR \u00e0 la demande du propri\u00e9taire.",
+    "commit": "0608bafb86a93bc9eb606892053a146f28ca432f",
     "pr": 0,
     "version": null,
     "versionCode": 21,
-    "publishedAt": 1797095888000,
-    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-47343b9",
+    "publishedAt": 1797164417000,
+    "url": "https://github.com/LityTech27/LityOS-Components/releases/tag/main-0608baf",
     "apks": {
       "lity.os": {
-        "name": "LityOS-main-47343b9.apk",
-        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-47343b9/LityOS-main-47343b9.apk",
-        "size": 52183433,
-        "sha256": "5c12fabfb654f9813288d230c349eb2c5c90a098d25b121d8cd584b32afd87e3",
+        "name": "LityOS-main-0608baf.apk",
+        "url": "https://github.com/LityTech27/LityOS-Components/releases/download/main-0608baf/LityOS-main-0608baf.apk",
+        "size": 52132922,
+        "sha256": "90a27e57eba66797858e296cff96c19e663bef34a6ca3639617b2b4bf4ecf7b9",
         "packageName": "lity.os",
         "versionCode": 21,
         "signerSha256": "a768efdbe5be84fffc1bbc1b428ae2f0432ddaaf4d47ffa2cf896828a2b91ff1"
@@ -26,6 +26,12 @@
     }
   },
   "recentPreviews": [
+    {
+      "commit": "0608bafb86a93bc9eb606892053a146f28ca432f",
+      "title": "V1 : correctifs, applis LityOS et retrait de KDE",
+      "summary": "Correctifs V1 puis retrait de KDE, dans une seule PR \u00e0 la demande du propri\u00e9taire.",
+      "publishedAt": 1797164417000
+    },
     {
       "commit": "47343b9f4a4d3d710f0f0e6da9abdfe9f2650f4c",
       "title": "LityOS Fichiers : gestionnaire de fichiers \u00e0 la place de Dolphin",
@@ -79,12 +85,6 @@
       "title": "CI : tests unitaires ind\u00e9pendants des limites de Maven Central",
       "summary": "Le run 47418942339 (PR #181) a perdu 33 tests sur 1194 : repo1.maven.org a r\u00e9pondu HTTP 429 au t\u00e9l\u00e9chargeur de Robolectric pour android-all-instrumented (SDK 33 et 34).",
       "publishedAt": 1796479535000
-    },
-    {
-      "commit": "e335c5ee13874b0db5719d30eded906fa12272ee",
-      "title": "Applis : \u00e9viter la course de npm pendant l'installation de Paseo",
-      "summary": "Apr\u00e8s #179 (APK main-0878a1e, tablette, 4 d\u00e9c. 2026), npm install de Paseo \u00e9choue en ENOENT, syscall rename dans /root/.npm/cacache.",
-      "publishedAt": 1796416441000
     }
   ],
   "tests": [],
